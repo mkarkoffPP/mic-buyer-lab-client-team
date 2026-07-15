@@ -1,1 +1,1 @@
-# mic-buyer-lab-client-team
+# mci-buyer-lab-client-team
